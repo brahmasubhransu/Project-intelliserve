@@ -1,0 +1,9 @@
+{
+  "name": "IntelliServe - AI Enterprise Support",
+  "description": "An AI-powered enterprise support chatbot for HR, IT, and administrative queries, deployed at intelliserve3.vercel.app.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
